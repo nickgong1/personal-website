@@ -7,7 +7,7 @@ Plain HTML/CSS/JS, no build step. Works directly on GitHub Pages.
 ```
 index.html            Home: intro, news, publications, education
 gallery.html          Photo gallery
-assets/css/style.css  All styling (light + dark mode)
+assets/css/style.css  All styling
 assets/js/gallery.js  List of gallery photos
 assets/img/           Profile photo and publication teasers
 photos/               Gallery photos
@@ -18,7 +18,7 @@ photos/               Gallery photos
 - **Intro**: replace the "About Me" placeholder block in `index.html`.
 - **Links**: search `TODO` in `index.html` (Google Scholar URL, GitHub, CV, UIUC degree).
 - **CV**: put your PDF at `assets/cv.pdf`.
-- **Publication teasers**: replace `<div class="pub-thumb">Add teaser image</div>` with
+- **Publication teasers**: replace `<div class="pub-thumb">teaser</div>` with
   `<div class="pub-thumb"><img src="assets/img/instantedit.jpg" alt=""></div>`.
 - **Gallery**: copy photos into `photos/`, then add entries to `PHOTOS` in `assets/js/gallery.js`:
   ```js
