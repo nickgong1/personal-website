@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
   <header class="site-header">
@@ -18,9 +18,6 @@
         <li><a href="mailto:yimingg2@andrew.cmu.edu">Email</a></li>
         <!-- TODO: replace with your Google Scholar profile URL (https://scholar.google.com/citations?user=XXXX) -->
         <li><a href="https://scholar.google.com/citations?view_op=search_authors&mauthors=Yiming+Gong+CMU">Google Scholar</a></li>
-        <!-- TODO: replace with your GitHub username -->
-        <li><a href="https://github.com/">GitHub</a></li>
-        <!-- TODO: drop your CV at assets/cv.pdf -->
         <li><a href="assets/cv.pdf">CV</a></li>
         <li><a href="gallery.html">Gallery</a></li>
       </ul>
@@ -31,21 +28,19 @@
     <section class="about">
       <h2>About</h2>
       <img class="profile-photo" src="assets/img/profile.jpg" alt="Portrait of Yiming Gong">
-      <p>I am an MSR student at the <a href="https://www.ri.cmu.edu/">Robotics Institute</a>, Carnegie Mellon University, advised by <a href="https://www.cs.cmu.edu/~deva/">Deva Ramanan</a>.</p>
+      <p>I'm currently a master student in robotics (MSR) at Robotics Institute, Carnegie Mellon University, advised by <a href="https://www.cs.cmu.edu/~deva/">Prof. Deva Ramanan</a>.
+      Before that, I obtained my bachelor's degree in Computer Engineering and Mathematics at University of Illinois Urbana-Champaign, where I started my research with  <a href="https://dhoiem.cs.illinois.edu/">Prof. Derek Hoiem</a>.</p>
       <!-- TODO: replace the placeholder paragraphs below with your own introduction -->
-      <p class="intro-placeholder">[Write your intro here: your research interests, what you worked on at UIUC, and what you're excited about next.]</p>
-      <p class="intro-placeholder">[Add more paragraphs as needed.]</p>
+      <p>I'm broadly interested in systems that can understand, predict, and interact with the physical world. My research covers topics in computer vision and robotics, including continual learning, image/video generation, and robot manipulations.</p>
     </section>
 
     <section>
       <h2>News</h2>
       <ul class="news">
-        <li>[Oct 2026] New preprint on <a href="https://kaihua-chen.github.io/wanar_fixar/">camera-controlled long video generation</a>.</li>
-        <li>[2026] <a href="https://arxiv.org/abs/2510.08564">How to Teach Large Multimodal Models New Skills</a> accepted to ECCV 2026.</li>
-        <li>[Mar 2026] New preprint on <a href="https://humansensinglab.github.io/CtrlCamo">camouflage attacks via controllable image editing</a>.</li>
-        <li>[2025] Started my MSR at the Robotics Institute, CMU.</li>
-        <li>[Jun 2025] Two papers accepted to ICCV 2025.</li>
-        <li>[2024] AnytimeCL accepted to ECCV 2024 as an oral presentation.</li>
+        <li>[Jun 2026] <a href="https://arxiv.org/abs/2510.08564">How to Teach Large Multimodal Models New Skills</a> accepted to ECCV 2026.</li>
+        <li>[Aug 2025] Started my MSR at the Robotics Institute, CMU.</li>
+        <li>[Jun 2025] <a href="https://supercomputing-system-ai-lab.github.io/projects/instantedit/">InstantEdit</a> accepted to ICCV 2025.</li>
+        <li>[Jun 2024] <a href="https://zzhu.vision/anytime_continual_learning/">AnytimeCL</a> accepted to ECCV 2024 as an oral presentation.</li>
       </ul>
     </section>
 
@@ -53,17 +48,16 @@
       <h2>Publications</h2>
 
       <div class="pub">
-        <div class="pub-thumb">teaser</div>
+        <div class="pub-thumb wide"><img src="assets/img/world-action.png" alt="SLAP overview and latency versus LIBERO-Plus performance"></div>
         <div class="pub-body">
-          <a class="pub-title" href="https://kaihua-chen.github.io/wanar_fixar/">Hierarchical Diffusion for Camera-controlled Autoregressive Video Generation</a><br>
-          Kaihua Chen, <span class="me">Yiming Gong</span>, Deva Ramanan, Tarasha Khurana<br>
-          <span class="venue">arXiv 2026</span><br>
-          <span class="pub-links"><a href="https://arxiv.org/abs/2610.37983">Paper</a><span class="sep">|</span><a href="https://kaihua-chen.github.io/wanar_fixar/">Project Page</a></span>
+          <span class="pub-title">Predicting Semantic Latents for Robust and Efficient World-Action Models</span><br>
+          <span class="me">Yiming Gong</span>, Peter Schaldenbrand, Sandeep S. Zachariah, Kaihua Chen, Tarasha Khurana, Deva Ramanan<br>
+          <span class="venue">arXiv 2026</span>
         </div>
       </div>
 
       <div class="pub">
-        <div class="pub-thumb">teaser</div>
+        <div class="pub-thumb wide"><img src="assets/img/lmm-skills.png" alt="Results figure for How to Teach Large Multimodal Models New Skills"></div>
         <div class="pub-body">
           <a class="pub-title" href="https://arxiv.org/abs/2510.08564">How to Teach Large Multimodal Models New Skills</a><br>
           Zhen Zhu, <span class="me">Yiming Gong</span>, Yao Xiao, Yaoyao Liu, Derek Hoiem<br>
@@ -72,18 +66,9 @@
         </div>
       </div>
 
-      <div class="pub">
-        <div class="pub-thumb">teaser</div>
-        <div class="pub-body">
-          <a class="pub-title" href="https://humansensinglab.github.io/CtrlCamo">In-the-Wild Camouflage Attack on Vehicle Detectors through Controllable Image Editing</a><br>
-          Xiao Fang, <span class="me">Yiming Gong</span>, Stanislav Panev, Celso de Melo, Shuowen Hu, Shayok Chakraborty, Fernando De la Torre<br>
-          <span class="venue">arXiv 2026</span><br>
-          <span class="pub-links"><a href="https://arxiv.org/abs/2603.19456">Paper</a><span class="sep">|</span><a href="https://humansensinglab.github.io/CtrlCamo">Project Page</a></span>
-        </div>
-      </div>
 
       <div class="pub">
-        <div class="pub-thumb">teaser</div>
+        <div class="pub-thumb wide"><img src="assets/img/instantedit.png" alt="Diagram of InstantEdit inversion and regeneration"></div>
         <div class="pub-body">
           <a class="pub-title" href="https://supercomputing-system-ai-lab.github.io/projects/instantedit/">InstantEdit: Text-Guided Few-Step Image Editing with Piecewise Rectified Flow</a><br>
           <span class="me">Yiming Gong</span>, Zhen Zhu, Minjia Zhang<br>
@@ -93,7 +78,7 @@
       </div>
 
       <div class="pub">
-        <div class="pub-thumb">teaser</div>
+        <div class="pub-thumb wide"><img src="assets/img/geometric-edit.png" alt="Examples of 2D edits, 3D edits, and region refinement"></div>
         <div class="pub-body">
           <a class="pub-title" href="https://arxiv.org/abs/2507.23300">Training-free Geometric Image Editing on Diffusion Models</a><br>
           Hanshen Zhu, Zhen Zhu, Kaile Zhang, <span class="me">Yiming Gong</span>, Yuliang Liu, Xiang Bai<br>
@@ -103,7 +88,7 @@
       </div>
 
       <div class="pub">
-        <div class="pub-thumb">teaser</div>
+        <div class="pub-thumb wide"><img src="assets/img/anytimecl.png" alt="AnytimeCL architecture: encoder, tuned decoder, and prediction"></div>
         <div class="pub-body">
           <a class="pub-title" href="https://zzhu.vision/anytime_continual_learning/">Anytime Continual Learning for Open Vocabulary Classification</a><br>
           Zhen Zhu, <span class="me">Yiming Gong</span>, Derek Hoiem<br>
@@ -114,18 +99,17 @@
     </section>
 
     <section>
-      <h2>Education</h2>
-      <ul class="edu">
-        <li><strong>Carnegie Mellon University</strong>, M.S. in Robotics, 2025 – present</li>
-        <!-- TODO: fill in your degree / major and years -->
-        <li><strong>University of Illinois Urbana-Champaign</strong>, B.S. in [Your Major], 20XX – 2025</li>
+      <h2>Misc</h2>
+      <ul class="news">
+        <li>When I have time, I like to watch movies, play badminton, and do some reading. I'm currently browsing through world histories with some focus on the classical Greco-Roman world and ancient Mesopotamia. If I have a longer vacation, I would like to travle, do some hiking, photography, and star gazing along the way.A few of the photos I have takenare in the <a href="gallery.html">gallery</a>.</li>
       </ul>
     </section>
+
   </main>
 
-  <footer class="site-footer">
+  <!-- <footer class="site-footer">
     <div class="container">© <span id="year"></span> Yiming Gong</div>
-  </footer>
+  </footer> -->
 
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
